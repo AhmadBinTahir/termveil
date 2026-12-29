@@ -27,7 +27,7 @@ They remove formatting, which is a different job. The strip-ansi README says it 
 ## Use
 
 ```sh
-npm install termveil
+npm install github:AhmadBinTahir/termveil
 ```
 
 ```js

@@ -45,7 +45,7 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test --test-concurrency=1 test/attacks.test.mjs test/benign.test.mjs test/streaming.test.mjs test/fuzz.test.mjs test/inspect.test.mjs test/package.test.mjs",
     "check": "npm run typecheck && npm run build && npm test",
-    "prepack": "npm run build"
+    "prepare": "npm run build"
   },
   "keywords": [
     "terminal",
